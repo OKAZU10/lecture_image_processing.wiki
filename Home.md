@@ -1,3 +1,4 @@
-Welcome to the lecture_image_processing wiki!
-
-Wiki編集済み
+授業中にWikiでレポートを作成するお話をしましたが，
+Wikiではその機能に向いていませんので，
+中止してください．
+すみませんが，よろしくお願いいたします．
